@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="XGuU6if8aUrBH8W8hPgS">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-5" edge="1" parent="1" source="e2iU7d8ZlyUDy2dbpnNE-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="e2iU7d8ZlyUDy2dbpnNE-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-6" edge="1" parent="1" source="e2iU7d8ZlyUDy2dbpnNE-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="e2iU7d8ZlyUDy2dbpnNE-4" value="&lt;div&gt;HTTPS&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-1" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="Client" vertex="1">
+          <mxGeometry height="140" width="170" x="170" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-2" parent="e2iU7d8ZlyUDy2dbpnNE-1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="Web Browser (Chrome, Firefox, etc)" vertex="1">
+          <mxGeometry height="80" relative="1" width="140" as="geometry">
+            <mxPoint x="10" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-4" parent="1" style="html=1;align=center;verticalAlign=middle;dashed=0;whiteSpace=wrap;" value="&amp;lt;&amp;lt; node&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Internet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="415" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-12" edge="1" parent="1" source="e2iU7d8ZlyUDy2dbpnNE-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="e2iU7d8ZlyUDy2dbpnNE-10" value="HTTP">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-7" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="Server" vertex="1">
+          <mxGeometry height="140" width="170" x="700" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-8" parent="e2iU7d8ZlyUDy2dbpnNE-7" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="&lt;div&gt;Web Server&amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;(Tomcat)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" relative="1" width="140" as="geometry">
+            <mxPoint x="10" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-9" edge="1" parent="1" source="e2iU7d8ZlyUDy2dbpnNE-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=5;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="e2iU7d8ZlyUDy2dbpnNE-7" value="HTTPS">
+          <mxGeometry relative="1" x="0.0095" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-25" edge="1" parent="1" source="e2iU7d8ZlyUDy2dbpnNE-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="e2iU7d8ZlyUDy2dbpnNE-23" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-27" edge="1" parent="1" source="e2iU7d8ZlyUDy2dbpnNE-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="e2iU7d8ZlyUDy2dbpnNE-13" value="TCP">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-10" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="Server" vertex="1">
+          <mxGeometry height="140" width="170" x="970" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-11" parent="e2iU7d8ZlyUDy2dbpnNE-10" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="&lt;div&gt;Application Backend&lt;/div&gt;&lt;div&gt;(Java)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" relative="1" width="140" as="geometry">
+            <mxPoint x="10" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-13" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="Server" vertex="1">
+          <mxGeometry height="140" width="170" x="970" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-14" parent="e2iU7d8ZlyUDy2dbpnNE-13" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="&lt;div&gt;Database Server&lt;/div&gt;&lt;div&gt;(Mysql)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" relative="1" width="140" as="geometry">
+            <mxPoint x="10" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-23" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="Third party" vertex="1">
+          <mxGeometry height="140" width="170" x="1220" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="e2iU7d8ZlyUDy2dbpnNE-24" parent="e2iU7d8ZlyUDy2dbpnNE-23" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" value="&lt;div&gt;File storage&lt;/div&gt;&lt;div&gt;(AWS Bucket)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" relative="1" width="140" as="geometry">
+            <mxPoint x="10" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
